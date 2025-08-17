@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizontal Images</title>
+    <style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f4f4;
+}
+.image-container {
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 40px;
+    width: 90%; 
+    max-width: 1200px; 
+    margin: 0 auto; 
+}
+.image {
+    width: 110%; 
+    height: 200px; 
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block; 
+    cursor: pointer;  
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+.image:hover {
+    transform: scale(1.05); 
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); 
+}
+</style>
+</head>
+<body>
+    <div class="image-container">
+        <img src="guest4.jpg" alt="Image 1" class="image">
+        <img src="guest.jpg" alt="Image 2" class="image">
+        <img src="guest2.jpg" alt="Image 3" class="image">
+        <img src="guest3.jpg" alt="Image 4" class="image">
+        <img src="guest1.jpg" alt="Image 5" class="image">
+        <img src="guest5.jpg" alt="Image 6" class="image">
+    </div>
+    <script>
+        // Example JavaScript to add interactivity or behavior (e.g., onClick event)
+   document.querySelectorAll('.image').forEach(image => {
+       image.addEventListener('click', function() {
+           alert('You clicked on ${image.alt}');
+       });
+   });
+</script>
+</body>
+</html>
